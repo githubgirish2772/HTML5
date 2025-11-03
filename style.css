@@ -1,0 +1,12 @@
+.main{
+    background-color: green;
+    padding: 25px;
+}
+.sub{
+    background-color: red;
+    padding: 5px;;
+}
+.child{
+    background-color: yellow;
+    padding: 5px;
+}
